@@ -454,7 +454,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$
 ;
 const base = "inline-flex items-center justify-center gap-2 rounded-full font-semibold tracking-wide transition active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50 focus:outline-none focus-visible:ring-4 focus-visible:ring-gold/40";
 const variants = {
-    primary: "bg-gradient-to-b from-sun to-gold text-ink shadow-gold hover:from-sun hover:to-sun",
+    primary: "dm-gold-button bg-gradient-to-b from-sun to-gold text-ink shadow-gold hover:from-sun hover:to-sun",
     secondary: "border-2 border-gold text-gold hover:bg-gold hover:text-ink",
     ghost: "text-white/80 hover:bg-white/10 hover:text-white",
     whatsapp: "bg-[#25D366] text-ink hover:bg-[#3fe07d]",

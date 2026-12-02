@@ -6,7 +6,11 @@ import { Badge, Price } from "./ui";
 
 export function ProductCard({ product }: { product: Product }) {
   return (
-    <article className="card group flex flex-col overflow-hidden transition hover:-translate-y-1 hover:border-gold/50">
+    <article
+      className={`card dm-product-card group flex flex-col overflow-hidden ${
+        product.isPromo ? "dm-promo-card" : ""
+      }`}
+    >
       <Link href={`/menu/${product.slug}`} className="relative block">
         <BrandImage
           src={product.imageUrl}
@@ -19,6 +23,7 @@ export function ProductCard({ product }: { product: Product }) {
           {!product.isAvailable && <Badge tone="red">Sold out</Badge>}
         </div>
       </Link>
+
       <div className="flex flex-1 flex-col p-5">
         <div className="flex items-start justify-between gap-3">
           <h3 className="font-display text-2xl leading-tight text-white">
@@ -28,9 +33,13 @@ export function ProductCard({ product }: { product: Product }) {
           </h3>
           <Price cents={product.priceCents} className="text-3xl leading-none" />
         </div>
+
         {product.description && (
-          <p className="mt-2 line-clamp-2 text-sm text-white/65">{product.description}</p>
+          <p className="mt-2 line-clamp-2 text-sm text-white/65">
+            {product.description}
+          </p>
         )}
+
         <div className="mt-auto flex items-center justify-between gap-3 pt-5">
           <Link
             href={`/menu/${product.slug}`}

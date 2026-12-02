@@ -11,7 +11,7 @@ const base =
 
 const variants: Record<Variant, string> = {
   primary:
-    "bg-gradient-to-b from-sun to-gold text-ink shadow-gold hover:from-sun hover:to-sun",
+  "dm-gold-button bg-gradient-to-b from-sun to-gold text-ink shadow-gold hover:from-sun hover:to-sun",
   secondary:
     "border-2 border-gold text-gold hover:bg-gold hover:text-ink",
   ghost: "text-white/80 hover:bg-white/10 hover:text-white",
